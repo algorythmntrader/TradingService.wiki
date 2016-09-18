@@ -1,7 +1,7 @@
 #Welcome to the ProjectAlpha Wiki!  
   
 Any Contributer are welcome!  
-If you learned something was not documented here, feel free to ad a topic.  
+If you learned something was not documented here, feel free to add a topic.  
   
 ##Content  
   
