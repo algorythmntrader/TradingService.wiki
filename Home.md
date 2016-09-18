@@ -1,4 +1,4 @@
-#Welcome to the ProjectAlpha wiki!  
+#Welcome to the ProjectAlpha Wiki!  
   
 ##Content  
   
